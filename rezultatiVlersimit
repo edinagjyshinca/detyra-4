@@ -1,0 +1,16 @@
+const aktivitetiStrudentit = 18;
+const projketiStudentit = 24;
+let provimiStudentit = 43;
+
+const maximumRezultati = 100;
+
+let rezultatiFinal = aktivitetiStrudentit + projketiStudentit + provimiStudentit;
+let perqindja = (rezultatiFinal / maximumRezultati) * 100;
+console.log("Para korrigjimit: totali është " + rezultatiFinal + " pikë (" + perqindja + "%).");
+
+provimiStudentit = 48;
+
+rezultatiFinal = aktivitetiStrudentit + projketiStudentit + provimiStudentit;
+perqindja = (rezultatiFinal / maximumRezultati) * 100;
+console.log("Pas korrigjimit: totali është " + rezultatiFinal + " pikë (" + perqindja + "%).");
+
